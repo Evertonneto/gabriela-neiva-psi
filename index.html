@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriela Neiva | Psicóloga Infantil</title>
+    <meta name="description"
+        content="Psicóloga Infantil Gabriela Neiva. Atendimento acolhedor e profissional para crianças e orientação para pais.">
+    <!-- Prévia ao compartilhar o link (WhatsApp, Instagram, Facebook...) -->
+    <!-- Se o site mudar para um domínio próprio, atualizar og:url, og:image e canonical -->
+    <link rel="canonical" href="https://evertonneto.github.io/gabriela-neiva-psi/">
+    <meta property="og:url" content="https://evertonneto.github.io/gabriela-neiva-psi/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Gabriela Neiva | Psicóloga Infantil">
+    <meta property="og:title" content="Gabriela Neiva | Psicóloga Infantil">
+    <meta property="og:description"
+        content="Atendimento acolhedor para crianças e orientação para pais. Agende uma conversa pelo WhatsApp.">
+    <meta property="og:image" content="https://evertonneto.github.io/gabriela-neiva-psi/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gabriela Neiva brincando com uma criança no consultório">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#FDFBF7">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=3">
+    <link rel="icon" type="image/png" sizes="500x500" href="assets/GN.png?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=3">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Phosphor Icons (versão fixa, só o estilo "regular" que o site usa) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/style.css">
+    <!-- Marca que o JS está ativo: só assim os elementos começam escondidos para a animação de entrada -->
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Gabriela Neiva<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#metodo">O Processo</a>
+                <a href="#contato" class="btn btn-outline">Contato</a>
+            </nav>
+            <!-- Hambúrguer feito em CSS (não depende da fonte de ícones) e vira "X" ao abrir -->
+            <button class="mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-nav-links" aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#metodo">O Processo</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container hero-container">
+                <div class="hero-text fade-in">
+                    <span class="badge">Psicologia Infantil</span>
+                    <h1>Um espaço seguro para o <span class="highlight">desenvolvimento</span> do seu filho.</h1>
+                    <p>Apoio emocional e psicológico com carinho e profissionalismo. Ajudo crianças a florescerem e
+                        oriento pais na jornada da educação.</p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/5583999379991?text=Ol%C3%A1%2C%20Gabriela!%20Gostaria%20de%20agendar%20uma%20conversa."
+                            target="_blank" rel="noopener" class="btn btn-primary">
+                            <i class="ph ph-whatsapp-logo"></i> Agende uma Conversa
+                        </a>
+                        <a href="#sobre" class="btn btn-secondary">Conheça mais</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in-delay">
+                    <div class="image-wrapper glass-effect">
+                        <!-- Imagem no balanço 2 (Rindo) -->
+                        <picture>
+                            <source type="image/webp"
+                                srcset="assets/brincando-800.webp 800w, assets/brincando-1200.webp 1200w"
+                                sizes="(max-width: 768px) 100vw, 560px">
+                            <img src="assets/brincando-1200.jpg" alt="Gabriela brincando no balanço com uma criança"
+                                class="main-img" width="1200" height="1800" fetchpriority="high">
+                        </picture>
+                        <div class="floating-card highlight-card">
+                            <i class="ph ph-heart heartbeat"></i>
+                            <div>
+                                <strong>Acolhimento</strong>
+                                <span>Ambiente lúdico e seguro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Decoração de fundo -->
+            <div class="blob shape-1"></div>
+        </section>
+
+        <!-- Sobre Mim Section -->
+        <section id="sobre" class="about section-padding">
+            <div class="container about-container">
+                <div class="about-image fade-in">
+                    <div class="image-wrapper">
+                        <!-- Imagem de perfil (Rosto) -->
+                        <picture>
+                            <source type="image/webp"
+                                srcset="assets/perfil-800.webp 800w, assets/perfil-1200.webp 1200w"
+                                sizes="(max-width: 768px) 100vw, 560px">
+                            <img src="assets/perfil-1200.jpg" alt="Retrato da Psicóloga Gabriela Neiva"
+                                class="profile-img" width="1200" height="1800" loading="lazy" decoding="async">
+                        </picture>
+                        <div class="experience-badge">
+                            <i class="ph ph-star-four"></i>
+                            <span>CRP 13/14474</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text fade-in-delay">
+                    <h2>Olá, eu sou a <span class="highlight">Gabriela</span></h2>
+                    <p class="lead">Sou apaixonada por acompanhar o desenvolvimento infantil e fortalecer os vínculos
+                        familiares.</p>
+                    <p>Acredito que cada criança tem um potencial único que merece ser nutrido em um ambiente seguro,
+                        lúdico e acolhedor. Minha prática clínica é baseada no respeito à infância e no trabalho em
+                        equipe com os pais.</p>
+                    <p>Mais do que focar em problemas, busco o desenvolvimento de habilidades socioemocionais para que a
+                        criança cresça com saúde mental e autonomia.</p>
+
+                    <ul class="about-list">
+                        <li><i class="ph ph-check-circle"></i> Foco no Bem-Estar da Criança</li>
+                        <li><i class="ph ph-check-circle"></i> Abordagem Lúdica e Empática</li>
+                        <li><i class="ph ph-check-circle"></i> Parceria e Orientação para os Pais</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços Section -->
+        <section id="servicos" class="services section-padding bg-light">
+            <div class="blob shape-2"></div>
+            <div class="container">
+                <div class="section-header center fade-in">
+                    <span class="badge">Especialidades</span>
+                    <h2>Como posso te ajudar?</h2>
+                    <p>Atendimentos personalizados para cada fase da sua família.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card hover-up fade-in">
+                        <div class="icon-box">
+                            <i class="ph ph-baby"></i>
+                        </div>
+                        <h3>Psicoterapia Infantil</h3>
+                        <p>Atendimento através do brincar (ludoterapia), ajudando a criança a expressar suas emoções,
+                            lidar com medos, ansiedade e mudanças comportamentais.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card hover-up fade-in" style="transition-delay: 0.1s;">
+                        <div class="icon-box">
+                            <i class="ph ph-users-three"></i>
+                        </div>
+                        <h3>Orientação de Pais</h3>
+                        <p>Um espaço para acolher as dúvidas e angústias maternas/paternas, construindo estratégias para
+                            lidar com os desafios da educação diária com mais leveza.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card hover-up fade-in" style="transition-delay: 0.2s;">
+                        <div class="icon-box">
+                            <i class="ph ph-puzzle-piece"></i>
+                        </div>
+                        <h3>Avaliação Psicológica</h3>
+                        <p>Processo cuidadoso para entender o funcionamento cognitivo, emocional ou de
+                            neurodesenvolvimento da criança, fornecendo encaminhamentos adequados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Funciona Section -->
+        <section id="metodo" class="method section-padding">
+            <div class="container">
+                <div class="method-layout">
+                    <div class="method-text fade-in">
+                        <span class="badge">O Processo</span>
+                        <h2>Um caminho lado a lado com a família</h2>
+                        <div class="step-list">
+                            <div class="step-item">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Entrevista Inicial com os Pais</h4>
+                                    <p>O primeiro encontro é só com os responsáveis para entender a história da criança
+                                        e o motivo da busca por atendimento.</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Sessões Lúdicas com a Criança</h4>
+                                    <p>As sessões são adaptadas à idade, usando jogos, desenhos e brinquedos como
+                                        ferramentas para a criança se expressar.</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Devolutiva e Orientação</h4>
+                                    <p>Encontros periódicos com os pais para compartilhar o processo e pensar em
+                                        estratégias juntos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="method-image fade-in-delay">
+                        <div class="image-wrapper img-mask">
+                            <!-- Imagem no balanço 1 (De costas/perspectiva brincando) -->
+                            <picture>
+                                <source type="image/webp"
+                                    srcset="assets/processo-800.webp 800w, assets/processo-1200.webp 1200w"
+                                    sizes="(max-width: 768px) 100vw, 560px">
+                                <img src="assets/processo-1200.jpg" alt="Gabriela acompanhando a criança no balanço"
+                                    width="1200" height="1800" loading="lazy" decoding="async">
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contato" class="contact section-padding bg-primary-dark text-white">
+            <div class="container contact-container">
+                <div class="contact-info fade-in">
+                    <h2>Vamos conversar?</h2>
+                    <p>Estou à disposição para tirar dúvidas e agendar uma primeira avaliação. Entre em contato pelo
+                        WhatsApp para um atendimento mais rápido.</p>
+
+                    <ul class="contact-details">
+                        <li>
+                            <i class="ph ph-whatsapp-logo"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/5583999379991" target="_blank" rel="noopener">(83) 99937-9991</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph ph-envelope-simple"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:gabrielanmi12@gmail.com">gabrielanmi12@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            <div>
+                                <strong>Lumiar Espaço Terapêutico</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Rua%20Bananeiras%2C%20361%2C%20Mana%C3%ADra%2C%20Jo%C3%A3o%20Pessoa%20-%20PB"
+                                    target="_blank" rel="noopener">Rua Bananeiras, 361, sala 107 – Manaíra, João Pessoa/PB</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            <div>
+                                <strong>Espaço Cora</strong>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Rua%20Cassimiro%20de%20Abreu%2C%2056%2C%20Jo%C3%A3o%20Pessoa%20-%20PB"
+                                    target="_blank" rel="noopener">Rua Cassimiro de Abreu, 56 – João Pessoa/PB</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="contact-action fade-in-delay">
+                    <div class="cta-card">
+                        <h3>Dê o primeiro passo</h3>
+                        <p>Clique no botão abaixo para me mandar uma mensagem direta no WhatsApp e agendar seu horário.
+                        </p>
+                        <a href="https://wa.me/5583999379991?text=Ol%C3%A1%2C%20Gabriela!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                            target="_blank" rel="noopener" class="btn btn-primary btn-large btn-full">
+                            <i class="ph ph-whatsapp-logo"></i> Chamar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">Gabriela Neiva<span>.</span></div>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/gabrielaneiva.psi/"
+                    aria-label="Instagram" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i></a>
+                <a href="https://www.linkedin.com/in/gabriela-neiva-de-miranda-453a68229/" aria-label="LinkedIn" rel="noopener"
+                    target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Gabriela Neiva. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
